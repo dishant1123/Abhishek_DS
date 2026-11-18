@@ -15,3 +15,4 @@ prediction  =model.predict(new_customer)
 
 print(new_customer)
 print(prediction[0])
+
