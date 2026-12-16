@@ -1,0 +1,14 @@
+----> user open  streamlit app 
+            | 
+        user upload  csv file  
+            | 
+        pandas reads 
+            |
+        user enter a  question  
+            | 
+        python extracts relevent  information from  csv file 
+            | 
+        information is sent to the  LLM API 
+            | 
+        streamlit  display  answer  
+

@@ -1,0 +1,16 @@
+Order_ID,Product,Category,City,Quantity,Price
+101,Laptop,Electronics,Ahmedabad,2,50000
+102,Mobile,Electronics,Mumbai,3,20000
+103,Headphones,Accessories,Delhi,5,2000
+104,Keyboard,Accessories,Ahmedabad,4,1500
+105,Laptop,Electronics,Mumbai,1,50000
+106,Mobile,Electronics,Delhi,2,20000
+107,Mouse,Accessories,Ahmedabad,6,800
+108,Tablet,Electronics,Mumbai,2,25000
+109,Headphones,Accessories,Delhi,3,2000
+110,Laptop,Electronics,Ahmedabad,1,50000
+111,Mobile,Electronics,Mumbai,4,20000
+112,Keyboard,Accessories,Delhi,5,1500
+113,Tablet,Electronics,Ahmedabad,3,25000
+114,Mouse,Accessories,Mumbai,4,800
+115,Laptop,Electronics,Delhi,2,50000
